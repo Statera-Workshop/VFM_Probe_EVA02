@@ -1,0 +1,16 @@
+{
+ "name": "probe_eva02",
+ "group": "VFM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "pretrained features beat random init",
+ "metric": "probe top1",
+ "value": 0.7698,
+ "chance": 0.4339,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.006,
+ "gpu": "1",
+ "date": "2026-12-14 15:45",
+ "notes": "timm:eva02_small_patch14_224.mim_in22k; frozen features, mean-pooled; 10000 train crops"
+}
